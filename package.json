@@ -1,0 +1,24 @@
+{
+  "name": "diffprism",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AST-powered semantic diff review, blast-radius analysis, and contract governance for AI-assisted TypeScript codebases.",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @diffprism/core && npm run build -w @diffprism/cli && npm run build -w @diffprism/mcp-server",
+    "typecheck": "npm run build -w @diffprism/core && npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "cli": "npm run dev -w @diffprism/cli --"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@diffprism/mcp-server",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "diffprism-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@diffprism/core": "0.1.0",
+    "zod": "^3.24.2"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@diffprism/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "diffprism": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@diffprism/core": "0.1.0"
+  }
+}
